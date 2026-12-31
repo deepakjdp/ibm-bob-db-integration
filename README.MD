@@ -3,7 +3,7 @@
 
 Overview
 
-The problem: Getting answers from a database usually means writing SQL, knowing table and column names, and having the right tools set up. That slows down anyone who isn't a database expert.
+The problem: To get an answer from a database, you need to know SQL, understand the table and column names, and have the right tools installed. For anyone who isn't a database expert, this takes time and gets in the way of the real work..
 
 The solution: With IBM Bob and the DBHub MCP server, you can ask questions in plain English, like "Show me the top 4 users". Bob writes the SQL, runs it on your database and shows you the results.
 
