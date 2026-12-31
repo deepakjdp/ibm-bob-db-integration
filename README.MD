@@ -1,5 +1,50 @@
 # Talk to Your PostgreSQL Database with Bob + DBHub
 
+Overview
+The problem: Getting answers from a database usually means writing SQL, knowing table and column names, and having the right tools set up. That slows down anyone who isn't a database expert.
+
+The solution: With IBM Bob and the DBHub MCP server, you can ask questions in plain English, like "Show me the top 4 users". Bob writes the SQL, runs it on your database and shows you the results.
+
+In this demo, you will see how to:
+
+Connect IBM Bob to a PostgreSQL database in a few lines of configuration
+Explore a database schema by asking questions
+Query, filter and summarize data without writing SQL
+Keep access safe with read-only permissions
+Key terms
+
+Term	Simple explanation
+IBM Bob	The AI assistant you talk to. It understands your request and writes the SQL.
+MCP (Model Context Protocol)	A standard way for AI assistants to connect to external tools and data, like a USB port for AI.
+DBHub	An MCP server that acts as the bridge between Bob and your database.
+PostgreSQL	The database that stores the data and runs the query.
+How a request flows
+
+rows
+
+You
+ask in plain English
+
+Bob
+writes the SQL
+
+DBHub
+sends SQL to the database
+
+PostgreSQL
+runs the query
+
+
+
+
+Example
+
+Step	What happens
+You type	"Show me the top 4 users"
+Bob writes	SELECT * FROM users LIMIT 4;
+DBHub runs	Sends the SQL to PostgreSQL unchanged
+You get	A table with 4 rows
+
 A demo of querying a PostgreSQL database in plain English from Bob, using
 [DBHub](https://github.com/bytebase/dbhub), an open-source MCP (Model Context Protocol) server.
 
