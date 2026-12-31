@@ -1,4 +1,5 @@
-# Talk to Your PostgreSQL Database with Bob + DBHub
+# Query Your PostgreSQL Database in Plain English with IBM Bob and DBHub
+
 
 Overview
 
