@@ -23,31 +23,17 @@ Key terms
 | **PostgreSQL** | The database that stores the data and runs the query. |
 
 
-User
-ask in plain English
-
-IBM Bob
-writes the SQL
-
-DBHub
-sends SQL to the database
-
-PostgreSQL
-runs the query
-
-
 
 
 Example
 
-Step	What happens
-You type	"Show me the top 4 users"
-Bob writes	SELECT * FROM users LIMIT 4;
-DBHub runs	Sends the SQL to PostgreSQL unchanged
-You get	A table with 4 rows
+| Step | What Happens |
+|------|--------------|
+| **You type** | "Show me the top 4 users" |
+| **Bob writes** | `SELECT * FROM users LIMIT 4;` |
+| **DBHub runs** | Sends the SQL to PostgreSQL unchanged |
+| **You get** | A table with 4 rows |
 
-A demo of querying a PostgreSQL database in plain English from Bob, using
-[DBHub](https://github.com/bytebase/dbhub), an open-source MCP (Model Context Protocol) server.
 
 ## What this demo shows
 
