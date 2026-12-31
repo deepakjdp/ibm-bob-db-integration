@@ -1,6 +1,7 @@
 # Talk to Your PostgreSQL Database with Bob + DBHub
 
 Overview
+
 The problem: Getting answers from a database usually means writing SQL, knowing table and column names, and having the right tools set up. That slows down anyone who isn't a database expert.
 
 The solution: With IBM Bob and the DBHub MCP server, you can ask questions in plain English, like "Show me the top 4 users". Bob writes the SQL, runs it on your database and shows you the results.
