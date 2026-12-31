@@ -14,17 +14,16 @@ Query, filter and summarize data without writing SQL
 Keep access safe with read-only permissions
 Key terms
 
-Term	Simple explanation
-IBM Bob	The AI assistant you talk to. It understands your request and writes the SQL.
-MCP (Model Context Protocol)	A standard way for AI assistants to connect to external tools and data, like a USB port for AI.
-DBHub	An MCP server that acts as the bridge between Bob and your database.
-PostgreSQL	The database that stores the data and runs the query.
+IBM Bob	 -                      The AI assistant you talk to. It understands your request and writes the SQL.
+MCP (Model Context Protocol) - 	A standard way for AI assistants to connect to external tools and data, like a USB port for AI.
+DBHub. -	                    An MCP server that acts as the bridge between Bob and your database.
+PostgreSQL -	                The database that stores the data and runs the query.
 
 
-You
+User
 ask in plain English
 
-Bob
+IBM Bob
 writes the SQL
 
 DBHub
