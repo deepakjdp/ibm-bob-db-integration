@@ -18,9 +18,7 @@ IBM Bob	The AI assistant you talk to. It understands your request and writes the
 MCP (Model Context Protocol)	A standard way for AI assistants to connect to external tools and data, like a USB port for AI.
 DBHub	An MCP server that acts as the bridge between Bob and your database.
 PostgreSQL	The database that stores the data and runs the query.
-How a request flows
 
-rows
 
 You
 ask in plain English
