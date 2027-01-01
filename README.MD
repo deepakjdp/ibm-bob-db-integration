@@ -4,6 +4,11 @@
 Overview
 
 The problem: To get an answer from a database, you need to know SQL, understand the table and column names, and have the right tools installed. For anyone who isn't a database expert, this takes time and gets in the way of the real work..
+Your data has the answers, but getting them isn't easy. You need to:
+
+Know SQL
+Remember table and column names
+Set up and open the right tools
 
 The solution: With IBM Bob and the DBHub MCP server, you can ask questions in plain English, like "Show me the top 4 users". Bob writes the SQL, runs it on your database and shows you the results.
 
