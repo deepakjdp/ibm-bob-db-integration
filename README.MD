@@ -36,8 +36,8 @@ Example
 
 | Step | What Happens |
 |------|--------------|
-| **You type** | "Show me the top 4 users" |
-| **Bob writes** | `SELECT * FROM users LIMIT 4;` |
+| **You type** | "Show me all active users" |
+| **Bob writes** | `SELECT user_id, username, email, first_name, last_name, is_active, created_at, updated_at FROM users WHERE is_active = true ORDER BY user_id;` |
 | **DBHub runs** | Sends the SQL to PostgreSQL unchanged |
 | **You get** | A table with 4 rows |
 
